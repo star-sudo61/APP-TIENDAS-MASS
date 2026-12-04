@@ -1,0 +1,71 @@
+﻿sku,nombre,categoria,precio_regular
+SKU-1001,Leche Evaporada Gloria Azul 400g,Perecible,4.2
+SKU-1002,Leche Evaporada Ideal Amanecer 395g,Perecible,3.8
+SKU-1003,Leche Fresca Gloria UHT Entera 1L,Perecible,5.9
+SKU-1004,Leche Deslactosada Laive 1L,Perecible,6.2
+SKU-1005,Yogurt Gloria Fresa Galonera 1.8kg,Perecible,11.5
+SKU-1006,Yogurt Griego Laive Natural 500g,Perecible,8.9
+SKU-1007,Yogurt Bebible Gloria Durazno 1L,Perecible,6.5
+SKU-1008,Queso Edam Bonle Tajado 200g,Perecible,10.9
+SKU-1009,Queso Fresco Laive 250g,Perecible,9.5
+SKU-1010,Queso Crema Philadelphia 200g,Perecible,11.2
+SKU-1011,Mantequilla Gloria con Sal 200g,Perecible,8.5
+SKU-1012,Margarina Manty 300g,Perecible,5.2
+SKU-1013,Jamonada de Pollo Braedt 200g,Perecible,5.8
+SKU-1014,Jamón Inglés San Fernando 200g,Perecible,9.9
+SKU-1015,Jamón del País Otto Kunz 200g,Perecible,12.5
+SKU-1016,Hot Dog San Fernando Clásico 450g,Perecible,7.9
+SKU-1017,Hot Dog de Pollo Razzeto 500g,Perecible,8.5
+SKU-1018,Chorizo Parrillero Braedt 400g,Perecible,13.9
+SKU-1019,Tocino Ahumado Otto Kunz 200g,Perecible,14.5
+SKU-1020,Hamburguesa de Carne San Fernando 6 unid,Perecible,11.9
+SKU-1021,Nuggets de Pollo San Fernando 400g,Perecible,10.5
+SKU-1022,Filete de Pechuga de Pollo San Fernando 1kg,Perecible,18.9
+SKU-1023,Pan de Molde Blanco Bimbo Grande 600g,Perecible,8.5
+SKU-1024,Pan de Molde Integral Bimbo 480g,Perecible,9.2
+SKU-1025,Pan de Molde Unión Multisemillas 500g,Perecible,10.5
+SKU-1026,Pan Pita Integral Unión 6 unid,Perecible,6.8
+SKU-1027,Tortillas de Trigo Rapiditas Bimbo 10 unid,Perecible,7.5
+SKU-1028,Kekes Bimbo Marmoleado 250g,Perecible,6.2
+SKU-1029,Chocotón D'Onofrio Caja 500g,Perecible,16.9
+SKU-1030,Panetón Gloria Bolsa 900g,Perecible,22.9
+SKU-1031,Huevos Pardos La Calera 15 unid,Perecible,10.5
+SKU-1032,Huevos de Codorniz 24 unid,Perecible,6.9
+SKU-1033,Palta Hass Seleccionada 1kg,Perecible,8.9
+SKU-1034,Plátano de Seda 1kg,Perecible,3.5
+SKU-1035,Manzana Israel 1kg,Perecible,5.4
+SKU-1036,Fresa Seleccionada Bandeja 500g,Perecible,7.8
+SKU-1037,Papa Amarilla Tumbay 1kg,Perecible,4.8
+SKU-1038,Tomate Italiano 1kg,Perecible,4.2
+SKU-1039,Cebolla Roja 1kg,Perecible,3.2
+SKU-1040,Lechuga Americana Unidad,Perecible,2.9
+SKU-1041,Jugo de Naranja Frugos del Valle 1L,Perecible,4.5
+SKU-1042,Néctar de Durazno Pulp 1L,Perecible,4.2
+SKU-1043,Jugo Natural Selva Naranja 1L,Perecible,6.5
+SKU-1044,Chicha Morada Naturale 1L,Perecible,5.8
+SKU-1045,Inca Kola Sin Azúcar 1.5L,No Perecible,6.5
+SKU-1046,Coca Cola Original 1.5L,No Perecible,6.5
+SKU-1047,Agua Mineral San Mateo Sin Gas 2.5L,No Perecible,3.5
+SKU-1048,Bebida Rehidratante Sporade Tropical 500ml,No Perecible,2.5
+SKU-1049,Arroz Extra Costeño 750g,No Perecible,4.1
+SKU-1050,Arroz Superior Paisana 5kg,No Perecible,21.5
+SKU-1051,Azúcar Rubia Cartavio 1kg,No Perecible,4.3
+SKU-1052,Aceite Vegetal Primor Clásico 900ml,No Perecible,8.9
+SKU-1053,Aceite de Oliva Extra Virgen El Olivar 500ml,No Perecible,24.9
+SKU-1054,Fideos Spaghetti Don Vittorio 950g,No Perecible,4.8
+SKU-1055,Fideos Tornillo Molitalia 250g,No Perecible,1.9
+SKU-1056,Atún Filete Florida en Aceite Vegetal 140g,No Perecible,5.9
+SKU-1057,Trozos de Atún Campomar 140g,No Perecible,4.8
+SKU-1058,Lentejas Costeño 500g,No Perecible,4.5
+SKU-1059,Frejol Canario Costeño 500g,No Perecible,5.6
+SKU-1060,Avena Tradicional 3 Ositos 300g,No Perecible,3.6
+SKU-1061,Café Instantáneo Altomayo Gourmet 170g,No Perecible,19.9
+SKU-1062,Mermelada de Fresa Gloria Frasco 315g,No Perecible,6.8
+SKU-1063,Mayonesa Alacena 400g,No Perecible,8.2
+SKU-1064,Ketchup Alacena 380g,No Perecible,6.5
+SKU-1065,Crema de Ají Tari Alacena 400g,No Perecible,8.9
+SKU-1066,Galletas Soda Field Paquete 6 unid,No Perecible,3.8
+SKU-1067,Galletas Casino Menta 6 unid,No Perecible,4.5
+SKU-1068,Chocolate Sublime Clásico 30g,No Perecible,2.0
+SKU-1069,Cereal Ángel Flakes 500g,No Perecible,9.8
+SKU-1070,Sal de Mesa Emsal 1kg,No Perecible,2.2
