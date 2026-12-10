@@ -1,1 +1,5 @@
 out/
+<<<<<<< HEAD
+=======
+*.class
+>>>>>>> origin/feature/back-end-logic

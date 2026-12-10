@@ -59,11 +59,12 @@ public final class PantallaPrincipal extends JFrame {
     private static final Color AMARILLO = new Color(255, 196, 0);
     private static final Color FONDO = new Color(244, 245, 247);
     private static final Color TEXTO = new Color(33, 37, 41);
-    private static final Color VENCIDO = new Color(255, 226, 229);
-    private static final Color ULTIMO_DIA = new Color(255, 205, 210);
-    private static final Color URGENTE = new Color(255, 224, 204);
-    private static final Color ALERTA = new Color(255, 243, 214);
-    private static final Color PROXIMO = new Color(255, 249, 230);
+    private static final Color VENCIDO = new Color(255, 214, 218);
+    private static final Color BLOQUEADO_PREV = new Color(242, 215, 238);
+    private static final Color SIN_STOCK = new Color(233, 236, 239);
+    private static final Color ALERTA_ROJA = new Color(255, 228, 225);
+    private static final Color ALERTA_AMARILLA = new Color(255, 248, 214);
+    private static final Color ALERTA_VERDE = new Color(232, 248, 236);
 
     private static final int COL_LOTE = 0;
     private static final int COL_SKU = 1;
@@ -306,7 +307,7 @@ public final class PantallaPrincipal extends JFrame {
                 }
                 Fila fila = modelo.fila(tabla.convertRowIndexToModel(filaVista));
                 String oferta = fila.descuento().precioOferta() == null
-                        ? "no se vende"
+                        ? "venta bloqueada / no disponible"
                         : soles(fila.descuento().precioOferta());
                 tabla.setToolTipText(fila.lote().nombre()
                         + " · " + fila.lote().loteId()
@@ -546,7 +547,7 @@ public final class PantallaPrincipal extends JFrame {
             filas = lotes.stream()
                     .map(lote -> new Fila(
                             lote,
-                            DescuentoProgresivo.aplicar(hoy, lote.fechaCaducidad(), lote.precioRegular())))
+                            DescuentoProgresivo.aplicar(hoy, lote.fechaCaducidad(), lote.precioRegular(), lote.cantidadUnidades())))
                     .toList();
             fireTableDataChanged();
         }
@@ -600,7 +601,7 @@ public final class PantallaPrincipal extends JFrame {
                 case COL_INGRESO -> lote.fechaIngreso();
                 case COL_CADUCIDAD -> lote.fechaCaducidad();
                 case COL_DIAS -> descuento.diasRestantes();
-                case COL_DESCUENTO -> descuento.vencido() ? null : descuento.porcentaje();
+                case COL_DESCUENTO -> descuento.bloqueado() ? null : descuento.porcentaje();
                 case COL_OFERTA -> descuento.precioOferta();
                 case COL_ESTADO -> descuento.estado();
                 default -> "";
@@ -643,12 +644,16 @@ public final class PantallaPrincipal extends JFrame {
             if (descuento.vencido()) {
                 return VENCIDO;
             }
+            if (descuento.diasRestantes() == 0) {
+                return BLOQUEADO_PREV;
+            }
+            if (descuento.bloqueado()) {
+                return SIN_STOCK;
+            }
             return switch (descuento.porcentaje()) {
-                case 70 -> ULTIMO_DIA;
-                case 50 -> URGENTE;
-                case 30 -> ALERTA;
-                case 15 -> PROXIMO;
-                default -> Color.WHITE;
+                case 30 -> ALERTA_ROJA;
+                case 10 -> ALERTA_AMARILLA;
+                default -> ALERTA_VERDE;
             };
         }
     }
